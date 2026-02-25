@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Productivity Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard">
+
+    <header>
+      <h1>📚 Student Productivity Dashboard</h1>
+      <p>Organize tasks, track progress, and stay productive!</p>
+    </header>
+
+    <!-- Stats Cards -->
+    <div class="stats">
+      <div class="stat-card total">
+        <h3>Total Tasks</h3>
+        <p id="totalTasks">0</p>
+      </div>
+      <div class="stat-card completed">
+        <h3>Completed</h3>
+        <p id="completedTasks">0</p>
+      </div>
+      <div class="stat-card pending">
+        <h3>Pending</h3>
+        <p id="pendingTasks">0</p>
+      </div>
+    </div>
+
+    <!-- Add Task Card -->
+    <div class="card">
+      <h2>Add New Task</h2>
+      <div class="form">
+        <input type="text" id="title" placeholder="Task Title">
+        <textarea id="description" placeholder="Task Description"></textarea>
+        <input type="date" id="deadline">
+        <button class="btn-primary" onclick="addTask()">Add Task</button>
+      </div>
+    </div>
+
+    <!-- Progress Card -->
+    <div class="card">
+      <h2>Progress</h2>
+      <div class="progress-bar">
+        <div id="progressFill"></div>
+      </div>
+      <p id="progressText"></p>
+    </div>
+
+    <!-- Task List Card -->
+    <div class="card">
+      <h2>Your Tasks</h2>
+      <ul id="taskList"></ul>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
